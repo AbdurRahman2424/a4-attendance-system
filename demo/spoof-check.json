@@ -1,0 +1,47 @@
+{
+  "note": "Recorded spoof check on PAD test-set images, not a live camera attempt",
+  "threshold": 0.5,
+  "cases": [
+    {
+      "key": "print",
+      "label": "PRINT ATTACK - CASIA-FASD",
+      "note": "printed photo held to a camera",
+      "file": "10_8.avi_125_fake.jpg",
+      "texture": 0.786283825673523,
+      "cnn": 4.626471763913287e-06,
+      "accepted": false
+    },
+    {
+      "key": "replay",
+      "label": "SCREEN REPLAY - SiW",
+      "note": "face replayed on a screen",
+      "file": "spoof_001-1-2-1-1_120.jpg",
+      "texture": 0.8011690944316281,
+      "cnn": 0.9805474281311035,
+      "accepted": true
+    },
+    {
+      "key": "real",
+      "label": "BONA FIDE - CASIA-FASD",
+      "note": "a real face",
+      "file": "15_2.avi_125_real.jpg",
+      "texture": 0.8005253982561304,
+      "cnn": 0.8744536638259888,
+      "accepted": true
+    },
+    {
+      "key": "real_siw",
+      "label": "BONA FIDE - SiW",
+      "note": "a real face",
+      "file": "live_001-1-1-1-1_120.jpg",
+      "texture": 0.8151206794388202,
+      "cnn": 0.9995508790016174,
+      "accepted": true
+    }
+  ],
+  "measured": {
+    "print APCER": "30% at threshold 0.5, 15% at 0.7 (CASIA-FASD)",
+    "texture strategy": "100% print APCER - no security",
+    "replay": "mostly accepted - liveness is advisory, behind human review"
+  }
+}
